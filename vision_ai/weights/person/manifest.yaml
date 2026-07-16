@@ -1,0 +1,11 @@
+detector: person
+default_variant: yolo11n_coco_person
+variants:
+  yolo11n_coco_person:
+    backend: ultralytics
+    precision: fp32
+    file: yolo11n.pt
+    sha256: null
+    license: AGPL-3.0
+    source: "Ultralytics YOLO11n, COCO-pretrained (80 classes), filtered at inference time to the 'person' class via class_filter"
+    trained_on: COCO

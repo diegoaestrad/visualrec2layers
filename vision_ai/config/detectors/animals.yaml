@@ -1,0 +1,4 @@
+# Scaffolded, not yet implemented — see vision_ai/detectors/animals/detector.py
+enabled: false
+weights: ""
+class_filter: [dog, cat, horse, bird, cow, sheep]

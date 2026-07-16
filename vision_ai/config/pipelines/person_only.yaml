@@ -1,0 +1,5 @@
+name: person_only
+stages:
+  - name: person
+    depends_on: []
+    scope: full_image

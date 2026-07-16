@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model artifacts (tracked via manifest.yaml + external storage, not git)
+vision_ai/weights/**/*.pt
+vision_ai/weights/**/*.onnx
+vision_ai/weights/**/*.engine
+vision_ai/weights/**/*.torchscript
+
+# Runtime outputs
+vision_ai/outputs/runs/*
+!vision_ai/outputs/runs/.gitkeep
+
+# Datasets (raw/processed data is not committed, benchmarks samples may be)
+vision_ai/datasets/raw/*
+vision_ai/datasets/processed/*
+!vision_ai/datasets/raw/.gitkeep
+!vision_ai/datasets/processed/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

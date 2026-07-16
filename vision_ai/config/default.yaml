@@ -1,0 +1,35 @@
+# Base configuration, always loaded first. Overridden by profiles/*.yaml,
+# then config/detectors/*.yaml, then config/pipelines/*.yaml, then CLI overrides.
+
+device:
+  preference: auto        # auto -> tries CUDA, then MPS, then CPU
+  half_precision: false
+  backend: ultralytics
+
+inference:
+  confidence: 0.25
+  iou: 0.45
+  image_size: 640
+  batch_size: 1
+
+tiling:
+  enabled: false
+  tile_size: 1024
+  overlap: 0.2
+  min_image_dim_to_trigger: 4000
+  global_nms_iou: 0.5
+  containment_ratio_threshold: 0.9
+
+tracking:
+  enabled: false
+  backend: noop
+
+output:
+  save_images: true
+  save_video: false
+  save_json: true
+  save_csv: false
+  save_crops: false
+  output_dir: vision_ai/outputs/runs
+
+active_pipeline: person_only

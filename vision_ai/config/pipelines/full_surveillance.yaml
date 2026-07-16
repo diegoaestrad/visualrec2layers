@@ -1,0 +1,36 @@
+# Only 'person' is enabled by default (see config/detectors/*.yaml) — the
+# remaining stages are wired here to prove the scoping/dependency mechanism
+# end-to-end and will activate automatically once their detectors are
+# implemented and flipped to enabled: true.
+name: full_surveillance
+stages:
+  - name: person
+    depends_on: []
+    scope: full_image
+  - name: face
+    depends_on: [person]
+    scope:
+      within: person
+      padding: 0.1
+  - name: vehicle
+    depends_on: []
+    scope: full_image
+  - name: license_plate
+    depends_on: [vehicle]
+    scope:
+      within: vehicle
+      padding: 0.05
+  - name: ocr
+    depends_on: [license_plate]
+    scope:
+      within: license_plate
+      padding: 0.02
+  - name: logos
+    depends_on: []
+    scope: full_image
+  - name: animals
+    depends_on: []
+    scope: full_image
+  - name: traffic_signs
+    depends_on: []
+    scope: full_image

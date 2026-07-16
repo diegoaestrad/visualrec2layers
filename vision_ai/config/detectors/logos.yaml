@@ -1,0 +1,4 @@
+# Scaffolded, not yet implemented — see vision_ai/detectors/logos/detector.py
+enabled: false
+weights: ""
+class_filter: null

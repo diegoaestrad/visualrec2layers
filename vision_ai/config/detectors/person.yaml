@@ -1,0 +1,11 @@
+enabled: true
+weights: yolo11n_coco_person
+inference:
+  confidence: 0.25
+  iou: 0.45
+  image_size: 1280
+device:
+  preference: auto
+  half_precision: false
+  backend: ultralytics
+class_filter: [person]

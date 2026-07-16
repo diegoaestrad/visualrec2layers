@@ -1,0 +1,4 @@
+# Scaffolded, not yet implemented — point weights/class_filter at your own model to activate
+enabled: false
+weights: ""
+class_filter: null
